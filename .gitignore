@@ -1,0 +1,13 @@
+# Локальный клон Online Boutique
+/microservices-demo/
+
+# Статьи в корне и в каталоге papers
+/*.pdf
+/papers/
+
+# Приватные заметки и учётные данные
+/private/
+admin.conf
+super-admin.conf
+*.kubeconfig
+.env
