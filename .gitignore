@@ -11,3 +11,4 @@ admin.conf
 super-admin.conf
 *.kubeconfig
 .env
+context.*
